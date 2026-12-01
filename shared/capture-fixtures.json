@@ -1,0 +1,26 @@
+{
+  "comment": "Filter fixtures shared by the Android and Mac tests. expect: upload (sent for correction), local (counted on the device, never uploaded), skip (not saved). reason names the rule for skip and local.",
+  "cases": [
+    { "text": "I will send the report by tomorrow evening", "expect": "upload" },
+    { "text": "can you please revert back to me on this", "expect": "upload" },
+    { "text": "He don't know where is the meeting room", "expect": "upload" },
+    { "text": "  Hey, are you coming to the office today?  ", "expect": "upload" },
+    { "text": "I recieve your mesage yesterday and i will reply soon", "expect": "upload" },
+    { "text": "Let's meet at 5 pm near the station, ok?", "expect": "upload" },
+    { "text": "ok", "expect": "skip", "reason": "too-short" },
+    { "text": "on my way", "expect": "skip", "reason": "too-short" },
+    { "text": "", "expect": "skip", "reason": "empty" },
+    { "text": "https://example.com/some/long/path?x=1", "expect": "skip", "reason": "url" },
+    { "text": "www.example.com", "expect": "skip", "reason": "url" },
+    { "text": "someone@example.com", "expect": "skip", "reason": "email" },
+    { "text": "+91 98765 43210", "expect": "skip", "reason": "numbers" },
+    { "text": "12/04/2026 10:30", "expect": "skip", "reason": "numbers" },
+    { "text": "483920", "expect": "skip", "reason": "numbers" },
+    { "text": "OTP 4K9X2B", "expect": "skip", "reason": "otp" },
+    { "text": "const x = foo(bar); if (x > 0) { return y_z; }", "expect": "skip", "reason": "code" },
+    { "text": "SELECT * FROM users WHERE id = $1;", "expect": "skip", "reason": "code" },
+    { "text": "da naan vandhutu irukken seri va", "expect": "local", "reason": "not-english" },
+    { "text": "enna panra machan saptiya illa", "expect": "local", "reason": "not-english" },
+    { "text": "seri da naan apram call panren", "expect": "local", "reason": "not-english" }
+  ]
+}

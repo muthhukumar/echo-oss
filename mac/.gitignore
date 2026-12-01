@@ -1,0 +1,5 @@
+.build/
+build/
+# Firebase config for the Echo Mac app; download it with
+#   firebase apps:sdkconfig IOS <APP_ID> --project <your-project-id> -o mac/GoogleService-Info.plist
+GoogleService-Info.plist

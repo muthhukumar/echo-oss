@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "note": "Fixed error-tag list shared by the MCP server, the Android app and the Mac tracker. Ask before changing it.",
+  "severities": [
+    { "id": "major", "definition": "Changes or hides the meaning, or a fluent reader would clearly notice it as a mistake." },
+    { "id": "minor", "definition": "A real grammar or spelling error, but the meaning is still clear." },
+    { "id": "style", "definition": "Not wrong in context, only less polished. Lowercase starts and missing full stops in casual chat are always style." }
+  ],
+  "tags": [
+    {
+      "id": "spelling",
+      "name": "Spelling",
+      "definition": "A word is spelled wrongly. Names, Tanglish words, slang and product terms are not spelling errors.",
+      "examples": [{ "wrong": "I will recieve it tomorow", "right": "I will receive it tomorrow" }]
+    },
+    {
+      "id": "article",
+      "name": "Article",
+      "definition": "A, an or the is missing, extra, or the wrong one.",
+      "examples": [{ "wrong": "I am going to office", "right": "I am going to the office" }, { "wrong": "She is an doctor", "right": "She is a doctor" }]
+    },
+    {
+      "id": "preposition",
+      "name": "Preposition",
+      "definition": "The wrong preposition, or one that is missing or extra.",
+      "examples": [{ "wrong": "I am waiting for you since morning", "right": "I have been waiting for you since morning" }, { "wrong": "discuss about the plan", "right": "discuss the plan" }]
+    },
+    {
+      "id": "verb-tense",
+      "name": "Verb tense",
+      "definition": "The verb is in the wrong tense or form for the time being described.",
+      "examples": [{ "wrong": "Yesterday I go to the shop", "right": "Yesterday I went to the shop" }]
+    },
+    {
+      "id": "subject-verb-agreement",
+      "name": "Subject–verb agreement",
+      "definition": "The verb does not agree with its subject in number or person.",
+      "examples": [{ "wrong": "He don't know", "right": "He doesn't know" }, { "wrong": "The list of items are ready", "right": "The list of items is ready" }]
+    },
+    {
+      "id": "plural-singular",
+      "name": "Plural / singular",
+      "definition": "A noun is singular where it should be plural, or the other way round, including uncountable nouns.",
+      "examples": [{ "wrong": "I have two meeting today", "right": "I have two meetings today" }, { "wrong": "Send me the informations", "right": "Send me the information" }]
+    },
+    {
+      "id": "word-order",
+      "name": "Word order",
+      "definition": "Words are in an order a fluent speaker would not use, including questions and reported questions.",
+      "examples": [{ "wrong": "Can you tell me where is the station?", "right": "Can you tell me where the station is?" }]
+    },
+    {
+      "id": "word-choice",
+      "name": "Word choice",
+      "definition": "A real word, but not the right one for the meaning (including confused pairs like borrow/lend, then/than).",
+      "examples": [{ "wrong": "Can you borrow me your charger?", "right": "Can you lend me your charger?" }]
+    },
+    {
+      "id": "missing-word",
+      "name": "Missing word",
+      "definition": "A word the sentence needs is missing (other than an article or preposition).",
+      "examples": [{ "wrong": "I going home now", "right": "I am going home now" }]
+    },
+    {
+      "id": "extra-word",
+      "name": "Extra word",
+      "definition": "A word that should not be there (other than an article or preposition).",
+      "examples": [{ "wrong": "Although it rained, but we went out", "right": "Although it rained, we went out" }]
+    },
+    {
+      "id": "punctuation",
+      "name": "Punctuation",
+      "definition": "Wrong, missing or extra punctuation that affects reading, such as a missing question mark or a comma splice inside one sentence.",
+      "examples": [{ "wrong": "Are you coming.", "right": "Are you coming?" }, { "wrong": "its fine", "right": "it's fine" }]
+    },
+    {
+      "id": "capitalization",
+      "name": "Capitalization",
+      "definition": "Wrong capital letters, such as a lowercase \"i\" or a proper noun in lowercase. In casual chat this is usually style.",
+      "examples": [{ "wrong": "i will call you on monday", "right": "I will call you on Monday" }]
+    },
+    {
+      "id": "run-on",
+      "name": "Run-on sentence",
+      "definition": "Two or more sentences joined without the punctuation or linking word they need.",
+      "examples": [{ "wrong": "I reached home I will call you later", "right": "I reached home. I will call you later." }]
+    },
+    {
+      "id": "indian-english",
+      "name": "Indian English",
+      "definition": "A phrase common in Indian English that fluent speakers elsewhere find unusual or wrong.",
+      "examples": [{ "wrong": "Please do the needful", "right": "Please take care of it" }, { "wrong": "I will revert back", "right": "I will get back to you" }, { "wrong": "Can we prepone the meeting?", "right": "Can we move the meeting earlier?" }]
+    },
+    {
+      "id": "tone",
+      "name": "Tone",
+      "definition": "The words are correct but sound ruder, stiffer or more casual than intended for the context.",
+      "examples": [{ "wrong": "Send the file now.", "right": "Could you send the file when you get a chance?" }]
+    }
+  ]
+}

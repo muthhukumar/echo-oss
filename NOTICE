@@ -1,0 +1,21 @@
+Echo bundles the following third-party assets. The application code is MIT; see LICENSE.
+
+AOSP LatinIME English (US) word list
+  Copyright The Android Open Source Project
+  Licensed under the Apache License, Version 2.0.
+  Source: https://codeberg.org/Helium314/aosp-dictionaries
+  Full text: licenses/Apache-2.0.txt
+
+Inter
+  Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+  SIL Open Font License, Version 1.1.
+
+JetBrains Mono
+  Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+  SIL Open Font License, Version 1.1.
+
+Source Serif
+  Copyright 2014 Adobe (https://github.com/adobe-fonts/source-serif)
+  SIL Open Font License, Version 1.1.
+
+  Full text: licenses/OFL-1.1.txt

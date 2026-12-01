@@ -1,0 +1,85 @@
+/* Echo — Margin design language. Generated from design/src/build.mjs (direction 01, approved 2026-11-26).
+   Dark is the default; light via [data-theme="light"]. Android maps these 1:1 into designsystem/EchoColors.kt. */
+:root,[data-theme="dark"]{color-scheme:dark;
+  --bg: #0F1420;
+  --surface: #161C2A;
+  --surface-2: #1E2536;
+  --surface-3: #262E42;
+  --line: rgba(214,222,240,.08);
+  --line-2: rgba(214,222,240,.14);
+  --ink: #ECE8DF;
+  --ink-2: #B4B3AD;
+  --ink-3: #7E8292;
+  --accent: #E0505B;
+  --accent-ink: #F07F86;
+  --accent-dim: rgba(224,80,91,.16);
+  --on-accent: #FFFFFF;
+  --del: #F07F86;
+  --del-dim: rgba(224,80,91,.14);
+  --ins: #6FBF99;
+  --ins-ink: #A6DDC2;
+  --ins-dim: rgba(111,191,153,.12);
+  --amber: #E2B66B;
+  --amber-ink: #EBC88A;
+  --amber-dim: rgba(226,182,107,.14);
+  --good: #7FCBA5;
+  --rec: #E0505B;
+  --rec-dim: rgba(224,80,91,.22);
+  --bar: #2C3550;
+  --bar-strong: #59627E;
+  --kb-bg: #0B0F18;
+  --key: #232A3C;
+  --key-mod: #171D2C;
+  --key-ink: #ECE8DF;
+  --key-ink-2: #A9ABB5;
+  --key-ink-3: #6E7386;
+  --key-shadow: 0 1px 0 rgba(0,0,0,.55);
+  --trail: #F07F86;
+}
+[data-theme="light"]{color-scheme:light;
+  --bg: #F6F3EC;
+  --surface: #FFFDF8;
+  --surface-2: #ECE7DC;
+  --surface-3: #E3DDD0;
+  --line: rgba(28,32,48,.08);
+  --line-2: rgba(28,32,48,.15);
+  --ink: #1B2030;
+  --ink-2: #4D5163;
+  --ink-3: #7F8291;
+  --accent: #B42535;
+  --accent-ink: #A61F2F;
+  --accent-dim: rgba(180,37,53,.1);
+  --on-accent: #FFFFFF;
+  --del: #B42535;
+  --del-dim: rgba(180,37,53,.08);
+  --ins: #2E8360;
+  --ins-ink: #1F6B4C;
+  --ins-dim: rgba(46,131,96,.1);
+  --amber: #B57A12;
+  --amber-ink: #8E5F0C;
+  --amber-dim: rgba(181,122,18,.12);
+  --good: #2E8360;
+  --rec: #C42B3B;
+  --rec-dim: rgba(196,43,59,.18);
+  --bar: #DCD6C9;
+  --bar-strong: #9A9EAD;
+  --kb-bg: #E6E1D6;
+  --key: #FFFDF8;
+  --key-mod: #D3CDBF;
+  --key-ink: #1B2030;
+  --key-ink-2: #4D5163;
+  --key-ink-3: #8A8C98;
+  --key-shadow: 0 1px 0 rgba(28,32,48,.22);
+  --trail: #B42535;
+}
+:root{
+  --serif: "Source Serif 4", "Iowan Old Style", Charter, Georgia, serif; /* your sentences, headings */
+  --sans: "Inter", system-ui, sans-serif;  /* UI, keys */
+  --mono: "JetBrains Mono", ui-monospace, monospace; /* figures, tags */
+  --text-size: 16px; --h-weight: 500;
+  --key-r: 8px; --r-btn: 12px; --r-card: 12px;
+  --dur-press: 0ms; --dur-preview: 120ms; --dur-base: 200ms; --dur-exit: 140ms; --dur-slow: 280ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1); --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --nudge: 8%; /* how far content travels on enter */
+  --dur-stack: 300ms; --parallax: 25%; /* screen push/close: full-width card slide, the one below drifts 25% */
+}

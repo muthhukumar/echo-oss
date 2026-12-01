@@ -1,0 +1,34 @@
+{
+  "name": "echo-mcp",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node server/main.ts",
+    "start:http": "node server/main.ts --http",
+    "runner": "node runner/main.ts",
+    "runner:install": "node runner/install-launchd.ts",
+    "typecheck": "tsc -p .",
+    "test": "sh test/run-emulator.sh",
+    "test:unit": "vitest run test/unit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "firebase-admin": "^14.5.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "bin": {
+    "echo-mcp": "server/main.ts",
+    "echo-runner": "runner/main.ts"
+  }
+}

@@ -1,0 +1,31 @@
+name: MCP tests
+
+on:
+  push:
+    branches: [main]
+    paths: ["mcp/**", "shared/taxonomy.json", "firebase.json", ".github/workflows/mcp.yml"]
+  pull_request:
+    paths: ["mcp/**", "shared/taxonomy.json", "firebase.json", ".github/workflows/mcp.yml"]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mcp
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: mcp/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npm i -g firebase-tools
+      - run: npm run typecheck
+      - run: npm test

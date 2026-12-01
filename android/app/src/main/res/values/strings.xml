@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Echo</string>
+    <string name="tile_label">Echo capture</string>
+    <string name="widget_eyebrow">Phrase of the day</string>
+    <string name="widget_description">A phrase from your phrasebook and the cards due today</string>
+    <string name="widget_empty">Save natural phrases from your corrections and they show up here.</string>
+    <string name="reminder_channel">Review reminder</string>
+    <string name="reminder_channel_description">Once a day, at the time you choose, when cards are due</string>
+</resources>

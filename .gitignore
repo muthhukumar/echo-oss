@@ -1,0 +1,6 @@
+.DS_Store
+# The raw word list is 15 MB; rebuild it from the URL in shared/wordlist/README.md
+shared/wordlist/source/
+shared/emoji/source/
+firebase-debug.log
+firestore-debug.log
